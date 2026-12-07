@@ -1,0 +1,868 @@
+{
+  "common": {
+    "select": "Select",
+    "selectTime": "Select Time",
+    "drag&drop": "Drag & Drop",
+    "or": "Or",
+    "browseFile": "Browse File",
+    "fromDevice": "From Device",
+    "uploading": "Uploading...",
+    "fileSizeError": "File size should be less than 5MB",
+    "uploadComplete": "Upload Complete",
+    "noDataAvailable": "No Data Available!",
+    "error": "Oops, Something Went Wrong!",
+    "hour": "Hour",
+    "minute": "Minute",
+    "period": "Period",
+    "cancel": "Cancel",
+    "ok": "OK"
+  },
+  "authWrapperText": {
+    "title": "Here's A Quick Overview Of Your Current Status And Activities",
+    "footerText": "equipment-daddy, Inc."
+  },
+  "dashboard": {
+    "title": "Welcome Back, {{userName}}",
+    "desc": "Here's an overview of your platform's current activity.",
+    "analyticsAndReporting": "Analytics and Reports",
+    "ongoingTechLocations": "Ongoing Technician Locations",
+    "alt": "Welcome to equipment-daddy, Inc.",
+    "active": "Active",
+    "pending": "Pending",
+    "completed": "Completed",
+    "disputed": "Disputed",
+    "suspended": "Suspended",
+    "verified": "Verified",
+    "activeAccounts": "Active Accounts",
+    "pendingRequests": "Pending Requests",
+    "revenueSummary": "Revenue Summary",
+    "ongoingTechs": "Ongoing Technicians",
+    "viewAll": "View All",
+    "trackNow": "Track Now",
+    "fromLastMonth": "from last month",
+    "revenueFrom": "Revenue from",
+    "completedJobs": "Completed Jobs",
+    "totalJobs": "Total Jobs",
+    "totalTechs": "Total Technicians",
+    "totalCustomers": "Total Customers",
+    "period": "This Month"
+  },
+  "passwordValidationText": {
+    "required": "*Password is required.",
+    "charLength": "*Password must be at least 8 characters long.",
+    "lowerCase": "*Password must contain at least one lowercase letter.",
+    "upperCase": "*Password must contain at least one uppercase letter.",
+    "number": "*Password must contain at least one number.",
+    "specialChar": "*Password must contain at least one special character.",
+    "searchOrType": "Select or Type",
+    "hidePassword": "Hide password",
+    "showPassword": "Show password"
+  },
+  "signUp": {
+    "title": "Sign Up",
+    "desc": "Please enter the required personal details.",
+    "btnText": "Sign Up",
+    "btnTwoText": "Sign Up with Google",
+    "alreadyHaveAnAccount": "Already have an account?",
+    "signIn": "Sign In",
+    "signUpAs": "Sign up as",
+    "select": "Select",
+    "name": "Full Name",
+    "namePlaceholder": "Enter full name",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter password",
+    "phone": "Phone",
+    "phonePlaceholder": "Enter phone number",
+    "backTo": "Back to Sign in",
+    "continue": "Continue",
+    "success": "Sign up successful!"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "desc": "Please sign in to continue to your account.",
+    "btnText": "Sign In",
+    "googleSignIn": "Sign In with Google",
+    "facebookSignIn": "Sign In with Facebook",
+    "needAnAccount": "Need an account?",
+    "signUp": "Create one",
+    "forgotPass": "Forgot password?",
+    "rememberMe": "Remember me",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter password",
+    "success": "Login successful!",
+    "hidePassword": "Hide password",
+    "showPassword": "Show password",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "setNewPassScreen": {
+    "title": "Reset Password",
+    "desc": "Please enter the new password.",
+    "newPassword": "New Password",
+    "passwordPlaceholder": "Enter password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter password",
+    "btnText": "Confirm",
+    "backTo": "Back to Sign in",
+    "success": "Password reset successful!",
+    "error": "Failed to reset password!"
+  },
+  "forgotPasswordEmailScreen": {
+    "title": "Forgot Password",
+    "desc": "Please enter your email to recover your password.",
+    "descWithEmail": "Enter the OTP sent to {{emailAddress}}",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "btnText": "Verify Code",
+    "backTo": "Back to Sign in ",
+    "minute": "min",
+    "seconds": "sec",
+    "resendOtp": "Get Verification Code",
+    "didtGetCode": "Didn't get OTP Code?",
+    "otpSend": "OTP sent to your email successfully!",
+    "otpVerified": "OTP verified!"
+  },
+  "emailVerificationScreen": {
+    "title": "Email Verification",
+    "descWithEmail": "Enter the OTP sent to {{emailAddress}}",
+    "otpSend": "OTP sent to your email successfully!"
+  },
+  "verifyEmailScreen": {
+    "title": "Verify Email",
+    "descWithEmail": "Enter the OTP sent to {{emailAddress}}",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "btnText": "Get Verification Code",
+    "backTo": "Back to Sign in ",
+    "minute": "min",
+    "seconds": "sec",
+    "resendOtp": "Get Verification Code",
+    "didtGetCode": "Didn't get OTP Code?",
+    "otpVerified": "OTP verified!"
+  },
+  "technicianDetails": {
+    "title": "Technician Details",
+    "desc": "Please enter the required professional details.",
+    "skillSet": "Skill set",
+    "experience": "Experience",
+    "certificate": "Certifications",
+    "certificationName": "Certification Name",
+    "experienceName": "Experience Name",
+    "addMoreExperience": "Add More Experience",
+    "addMoreCertificate": "Add More Certificate",
+    "removeBtn": "Remove",
+    "submitBtn": " Submit",
+    "pendingApproval": "Pending Approval!",
+    "pendingApprovalDesc": "We will notify you once we verify your credentials.",
+    "buttonText": "Return to Sign In",
+    "placeholder": "Type Here",
+    "fileSizeLimitExceeded": "File size exceeds the limit of 5MB."
+  },
+  "sidebarRoutes": {
+    "bookings": "bookings",
+    "dashboard": "dashboard",
+    "userManagement": "User Management",
+    "jobManagement": "Job Management",
+    "invoicingAndPayment": "Payment & Invoicing",
+    "invoices": "invoices",
+    "chat": "chat",
+    "settings": "settings",
+    "notifications": "notifications",
+    "helpCenter": "help Center",
+    "availableJobs": "Available Jobs",
+    "acceptedJobs": "Accepted Jobs",
+    "logout": "logout",
+    "supportChat": "Support Chat"
+  },
+  "createRequest": {
+    "title": "Submit a Repair Request",
+    "desc": "Request repair service by entering details such as machinery type, repair issue, urgency level, images of equipment, location and service category.",
+    "btnText": "Submit Request",
+    "attachments": "Attachments",
+    "requestResponse": "Booking Request Successful!",
+    "requestDetails": "Your repair request has been successfully submitted.",
+    "close": "Close",
+    "viewBookDetails": "View Booking Details",
+    "requestCreated": "Request created successful",
+    "machineType": "Machine Type",
+    "repairIssue": "Repair Issue",
+    "serviceCategory": "Service Category",
+    "urgency": "Urgency",
+    "notes": "Notes",
+    "placeholder": "Type Here",
+    "address": "Address"
+  },
+  "jobCompleted": {
+    "title": "Job Completed",
+    "service": "Service",
+    "bookingDate": "Booking Date",
+    "contact": "Contact",
+    "totalAmount": "Total Amount",
+    "submitBtn": "Submit",
+    "returnToBookings": "Return to Bookings",
+    "desc": "How would you rate this technician?",
+    "rating": "Rating:",
+    "feedback": "Feedback:",
+    "placeholder": "Type Here",
+    "review": "Your rating and feedback for this technician"
+  },
+  "availableJobs": {
+    "title": "Available jobs",
+    "allJobs": "All Jobs",
+    "cancelRequest": "Cancel Request",
+    "requested": "Requested",
+    "connectAccount": {
+      "title": "Connect Your Account",
+      "description": "Please connect your account to start applying for jobs",
+      "buttonText": "Connect Account"
+    },
+    "tableData": {
+      "machine": "Machine",
+      "serviceCategory": "Service Category",
+      "distance": "Distance",
+      "notes": "Issue Description",
+      "date": "Date",
+      "time": "Time",
+      "urgency": "Urgency",
+      "action": "Action",
+      "offer": "Offer",
+      "decline": "Decline",
+      "customerName": "Customer Name",
+      "status": "Status"
+    },
+    "modals": {
+      "offerJob": "Offer Job",
+      "fixed": "Fixed Price",
+      "hourly": "Hourly Rate",
+      "offerJobDesc": "Please provide the date and time for this job.",
+      "date": "Date",
+      "dateRequired": "Please select a date.",
+      "timeRequired": "Please select a time.",
+      "time": "Time",
+      "timePlaceholder": "Type here",
+      "cancel": "Cancel",
+      "submit": "Submit",
+      "requestSubmitted": "Request Submitted",
+      "requestSubmittedDesc": "Your job offer request has been successfully submitted.",
+      "ok": "OK",
+      "declineJob": "Decline Job",
+      "declineJobDesc": "Do you want to decline this job?",
+      "no": "No",
+      "yes": "Yes",
+      "declinedJob": "Job Declined",
+      "declinedJobDesc": "You have successfully declined this job.",
+      "returnToDashboard": "Return to Dashboard",
+      "moveToEnRoute": "Move to En-Route",
+      "moveToEnRouteDesc": "Are you sure you want to move to the customers location?",
+      "hourlyRateRequired": "Please enter hourly rates.",
+      "hourlyRatesHasValue": "Hourly rate must be at least 0.1",
+      "hourlyRatesMaxValue": "Hourly rate cannot exceed 5000",
+      "hourlyRates": "Hourly Rates"
+    },
+    "jobDetails": {
+      "name": "Name",
+      "contact": "Contact",
+      "jobId": "Job ID:",
+      "serviceCategory": "Service Category",
+      "location": "Location",
+      "machineType": "Machine Type",
+      "urgency": "Urgency",
+      "notes": "Notes",
+      "uploadedPictures": "Uploaded Attachments",
+      "cancel": "Cancel",
+      "enRoute": "En-Route",
+      "startJob": "Start Job",
+      "generateInvoice": "Generate Invoice",
+      "completeJob": "Complete Job",
+      "close": "Close",
+      "chatBtn": "Chat",
+      "review": "Review",
+      "rating": "Rating"
+    }
+  },
+  "availableTechnicians": {
+    "title": "Available Technicians",
+    "all": "All",
+    "requested": "Requested",
+    "tableData": {
+      "technicianId": "Technician ID",
+      "technicianName": "Technician Name",
+      "note": "Note",
+      "arrivalDate": "Arrival Date",
+      "arrivalTime": "Arrival Time",
+      "action": "Action",
+      "accept": "Accept Offer",
+      "decline": "Decline Offer",
+      "pricing": "Pricing",
+      "ratings": "Ratings",
+      "notRated": "Not rated"
+    },
+    "modals": {
+      "acceptOffer": "Accept Offer",
+      "acceptOfferDesc": "Are you sure you want to accept this technician request?",
+      "yes": "Yes",
+      "no": "No",
+      "offerAccepted": "Offer Accepted",
+      "offerAcceptedDesc": "You have successfully accepted this technician request.",
+      "trackBooking": "Track Booking"
+    }
+  },
+  "acceptedJobs": {
+    "title": "Accepted Jobs",
+    "all": "All",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "payment": "Pending Payment",
+    "cancelled": "Cancelled",
+    "viewDetails": "View Details",
+    "trackOrder": "Track Order",
+    "cancelJob": "Cancel Job",
+    "reason": "Reason",
+    "reasonPlaceholder": "Type here",
+    "cancelJobDesc": "Are you sure you want to cancel this job?",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "helpCenter": {
+    "title": "Help Center",
+    "faqs": "FAQ's",
+    "errorPage": "404",
+    "topicNotFound": "Topic not found!",
+    "faqTopics": {
+      "jobManagement": "Job Management",
+      "userManagement": "User Management",
+      "paymentAndInvoicing": "Payment & Invoicing",
+      "analyticsAndReporting": "Analytics & Reporting",
+      "settings": "Settings",
+      "general": "General",
+      "navigationAndTracking": "Navigation & Tracking",
+      "accountManagement": "Account Management",
+      "requestingARepairService": "Requesting A Repair Service",
+      "realTimeTracking": "Real-Time Tracking",
+      "notifications": "Notifications",
+      "invoicingAndPayment": "Invoicing And Payment",
+      "jobProgressAndStatusUpdate": "Job Progress & Status Update",
+      "reviewAndFeedback": "Review & Feedback",
+      "reviewAndRating": "Review And Rating",
+      "technicalSupport": "Technical Support"
+    },
+    "chat": {
+      "name": "Raul",
+      "customerCare": "Customer Care Supervisor",
+      "inputPlaceholder": "Type Message...",
+      "text1": "Hey! Thanks for reaching out, I’m glad to help!",
+      "text2": "Hi Raul. Hopefully, we can fix this issue. I’ve been on the phone for a couple of hours unfortunately :(",
+      "text3": "What are three great applications of quantum computing?",
+      "text4": "Three great applications of quantum computing are optimization of complex problems, drug discovery, and cryptography."
+    },
+    "breadcrumbsError": "FAQ_TOPICS route requires an 'id' parameter"
+  },
+  "chatScreen": {
+    "messages": "Messages",
+    "newChat": "New Chat",
+    "typeYourMessage": "Type your message...",
+    "noMessages": "No Message(s)",
+    "attachments": "Attachments",
+    "startMessaging": "Select a chat to start messaging",
+    "sendMessage": "Send a message",
+    "broadcastMessage": "Broadcast a message",
+    "conversationExist": "Conversation already exists!",
+    "noChats": "No Chat(s)",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All",
+    "noPreview": "No Preview Available",
+    "search": "Search...",
+    "others": "others",
+    "chatAttachmentModal": {
+      "title": "Attachments",
+      "pdfAttachment": "PDF File",
+      "remove": "Remove",
+      "download": "Download",
+      "noAttachment": "No attachments added."
+    },
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "secondsAgo": "{count} sec ago",
+    "minutesAgo": "{count} min ago",
+    "daysAgo": "{count} day(s) ago",
+    "weeksAgo": "{count} week(s) ago",
+    "dateFormat": "{date}",
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "maxSizeLimitExceeded": "Documents exceed the size limit of 5MB",
+    "maxFileLimitExceeded": "You can only attach up to 5 files"
+  },
+  "invoice": {
+    "title": "Invoice",
+    "paymentAndInvoicing": "Payment & Invoicing",
+    "exportCSV": "Export CSV",
+    "search": "Search",
+    "invoicePayment": "Invoice Payment",
+    "paymentPage": "This is the Invoice Payment Page",
+    "invoiceNotPaid": "invoice is not paid",
+    "name": "Name",
+    "contact": "Contact",
+    "stripeId": "Stripe ID",
+    "customer": "Customer",
+    "technician": "Technician",
+    "tableData": {
+      "invID": "INV ID",
+      "customer": "Customer Name",
+      "paymentMethod": "Payment Method",
+      "invoiceNo": "Invoice Number",
+      "technician": "Technician Name",
+      "status": "Status",
+      "date": "Date",
+      "dueDate": "Due Date",
+      "amount": "Amount",
+      "action": "Action"
+    },
+    "billing": {
+      "taxExempted": "Tax Exempted",
+      "billTo": "Bill To:",
+      "customerName": "Customer Name",
+      "customerAddress": "Customer Address",
+      "dueDate": "Due Date",
+      "serviceDescription": "Service Description",
+      "rate": "Rate",
+      "qty": "QTY",
+      "hours": "Hours",
+      "amount": "Amount",
+      "deleteRow": "Delete Row",
+      "addAdditionalService": "Add Additional Service",
+      "totalAmount": "Total Amount:",
+      "desc": "Note: Please make the payment by the due date.",
+      "generateInvoice": "Generate Invoice"
+    }
+  },
+  "userManagement": {
+    "title": "User Management",
+    "exportCSV": "Export CSV",
+    "addNewUsr": "Add New User",
+    "search": "Search",
+    "selectAll": "Select All",
+    "tableData": {
+      "name": "Name",
+      "email": "Email",
+      "status": "Status",
+      "jobs": "Jobs",
+      "ratings": "Ratings",
+      "action": "Action"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "selectAll": "Select All",
+    "groupBy": "Group By:",
+    "date": "Date",
+    "loadingText": "Loading more notifications...",
+    "markBtnLoadTitle": "Marking all as read...",
+    "markBtnTitle": "Mark All as Read",
+    "noNotification": "No Notifications available!",
+    "noUnReadNotification": "No unread notifications!",
+    "notificationItem": {
+      "trackOrder": "Track Order",
+      "viewJobStatus": "View Job Status",
+      "viewSummary": "View Summary",
+      "viewDetails": "View Details",
+      "markBtnLoadTitle": "Marking",
+      "markBtnTitle": "Mark as Read"
+    }
+  },
+  "table": {
+    "rowsPerPage": "Rows per page",
+    "of10": "of 10",
+    "noDataAvailable": "No Data Available!"
+  },
+  "attachmentComponent": {
+    "attachment": "Attachments",
+    "pdfAttachment": "PDF Attachment",
+    "addAttachment": "Add Attachment",
+    "fileSizeExceeded": "*File size exceeded",
+    "uploadFailed": "Failed to upload files",
+    "maxSizeLimitExceeded": "Maximum attachments exceeded",
+    "noAttachment": "No attachments added."
+  },
+  "errors": {
+    "taxInformation": "Please add tax information to your account to create a booking.",
+    "email": {
+      "required": "*Email is required.",
+      "pattern": "*Enter a valid email.",
+      "invalid": "Invalid Phone Number Format."
+    },
+    "password": {
+      "required": "*Password is required.",
+      "minLength": "*Password must be at least 8 characters long.",
+      "lowercase": "*Password must include at least one lowercase letter.",
+      "uppercase": "*Password must include at least one uppercase letter.",
+      "number": "*Password must include at least one number.",
+      "specialChar": "*Password must contain at least one special character."
+    },
+    "confirmPassword": {
+      "required": "*Confirm Password is required.",
+      "match": "*Passwords do not match."
+    },
+    "name": {
+      "required": "*Name is required."
+    },
+    "firstName": {
+      "required": "*Full Name is required."
+    },
+    "lastName": {
+      "required": "*Full Name is required."
+    },
+    "role": {
+      "required": "*Role is required."
+    },
+    "phoneNumber": {
+      "required": "*Phone Number is required.",
+      "invalid": "*Invalid Phone Number Format."
+    },
+    "invalidEmail": {
+      "required": "Invalid Email Format"
+    },
+    "invalidPhoneNumber": {
+      "required": "Invalid Phone Number Format"
+    },
+    "commonError": {
+      "required": "Something went wrong!"
+    },
+    "technicianDetailsError": {
+      "required": "Skill set is required.",
+      "certificateError": "Certificate is required.",
+      "experienceError": "Experience is required."
+    },
+    "createRequest": {
+      "machineTypeRequired": "Machinery Type is required",
+      "repairIssueRequired": "Repair Issue is required",
+      "serviceCategoryRequired": "Service Category is required",
+      "urgencyRequired": "Urgency is required",
+      "addressRequired": "Address is required",
+      "notFound": "Failed to find the location. Please try again.",
+      "error": "An error occurred. Please try again.",
+      "missingApiKey": "API key is Missing",
+      "success": "Location found and marked on the map!",
+      "autoCompleteError": "Autocomplete ref is missing",
+      "location": "Please select a valid location on the map"
+    },
+    "breadcrumbs": {
+      "error": "useBreadcrumb must be used within a BreadcrumbProvider"
+    },
+    "downloadFile": "Failed to download file. Please try again."
+  },
+  "warning": {
+    "taxInformation": {
+      "start": "To create bookings, you need to add your tax information first. Please go to",
+      "link": "Settings → Manage Payment Methods",
+      "end": "to add your tax information."
+    }
+  },
+  "geocoding": {
+    "heading": "Address",
+    "placeholder": "Type here"
+  },
+  "booking": {
+    "title": "Bookings",
+    "jobManagement": "Job Management",
+    "exportCSV": "Export CSV",
+    "search": "Search",
+    "selectAll": "Select All",
+    "createBooking": "Create Bookings",
+    "viewDetails": "View Details",
+    "all": "All",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "payment": "Pending Payment",
+    "suspend": "Suspend",
+    "unsuspend": "Unsuspend",
+    "unsuspendUser": "Unsuspend User",
+    "unsuspendUserDesc": "Are you sure you want to unsuspend this user?",
+    "view": "View",
+    "cancel": "Cancel",
+    "suspendJob": "Suspend Job",
+    "suspendJobDesc": "Are you sure you want to suspend this job?",
+    "suspendUser": "Suspend User",
+    "suspendUserDesc": "Are you sure you want to suspend this user?",
+    "resend": "Resend",
+    "resendInvoice": "Resend Invoice",
+    "resendDesc": "Are you sure you want to resend the invoice?",
+    "tableData": {
+      "machine": "Machine",
+      "serviceCategory": "Service Category",
+      "notes": "Notes",
+      "urgency": "Urgency",
+      "date": "Date",
+      "time": "Time",
+      "status": "Status",
+      "trackOrder": "Track Order",
+      "invoice": "Invoice",
+      "action": "Actions",
+      "jobID": "Job ID",
+      "customerName": "Customer Name",
+      "technicianName": "Technician Name",
+      "location": "Location",
+      "createdDate": "Created Date",
+      "statusBtn": {
+        "invoice": "Invoice",
+        "viewDetails": "View Details",
+        "pendingTooltip": "Pending Request"
+      }
+    }
+  },
+  "trackBooking": {
+    "title": "Track Bookings",
+    "viewDetails": "View Details",
+    "tableData": {
+      "machine": "Machine",
+      "serviceCategory": "Service Category",
+      "notes": "Notes",
+      "urgency": "Urgency",
+      "trackOrder": "Track Order",
+      "invoice": "Invoice",
+      "viewDetails": "View Details",
+      "statusBtn": {
+        "trackOrder": "Track Order"
+      }
+    }
+  },
+  "trackOrder": {
+    "bookingId": "Booking ID",
+    "jobId": "Job ID",
+    "bookingDate": "Booking Date",
+    "estimatedTime": "Estimated Time",
+    "name": "Name",
+    "specialization": "Specialization",
+    "contact": "Contact",
+    "invoiceBtn": "Invoice",
+    "chatBtn": "Chat",
+    "payment": "Payment",
+    "location": "Location",
+    "needHelp": "Need Help?",
+    "orderSummary": "Order Summary",
+    "serviceCost": "Service Cost",
+    "discountApplied": "Discount Applied",
+    "travelFee": "Travel Fee",
+    "tax": "Tax",
+    "totalDue": "Total Due",
+    "technicianImgAlt": "user profile image",
+    "canceledRequest": "Canceled Request",
+    "pendingRequest": "Pending Request",
+    "noInvoice": "No Invoice",
+    "cancelBooking": "Cancel Booking",
+    "cancelConfirmation": "Are you sure you want to cancel?",
+    "cancelPrompt": "",
+    "moreOffers": "Want More Offers?",
+    "cancel": "Cancel",
+    "processing": "Processing...",
+    "cancelSuccess": "Booking cancelled successfully.",
+    "moreOffersSuccess": "Check out more offers!",
+    "error": "Something went wrong. Please try again.",
+    "cancelReason": "User requested cancellation."
+  },
+  "progressBar": {
+    "bookingConfirmed": "Booking Confirmed",
+    "technicianEnRoute": "Technician En Route",
+    "inProgress": "In Progress",
+    "completed": "Completed"
+  },
+  "settings": {
+    "title": "Settings",
+    "editPersonalInformation": {
+      "certifications": "Certifications",
+      "experience": "Experience"
+    },
+    "settings_options": {
+      "editPersonalInformation": "Edit Personal Information",
+      "managePaymentMethod": "Manage payment methods",
+      "preferences": "Preferences",
+      "privacyPolicy": "Privacy Policy",
+      "breadcrumbsError": "something went wrong"
+    }
+  },
+  "editPersonalInfo": {
+    "title": "Edit Personal Information",
+    "file": "Choose File",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "edit": "Edit",
+    "upload": "Upload",
+    "updatePassword": "Update Password",
+    "cancelUpdatePassword": "Cancel Update Password",
+    "userName": "Full Name",
+    "name": "Name",
+    "usernamePlaceholder": "Enter Full Name",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "someone@example.com",
+    "phoneLabel": "Phone",
+    "phonePlaceholder": "Enter Phone Number",
+    "success": "Profile updated successfully!",
+    "delete": "Delete",
+    "fileSizeLimit": "JPG, JPEG, Or PNG, Max Size Of 5MB",
+    "fileSizeLimitExceeded": "File size exceeds the limit of 5MB.",
+    "certifications": "Certifications",
+    "certification": "Certification",
+    "experience": "Experience",
+    "experiences": "Experiences",
+    "addMore": "Add More",
+    "add": "Add"
+  },
+  "preferences": {
+    "title": "Preferences",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "notificationSettings": "Notification Settings",
+    "enableNotifications": "Enable Notifications",
+    "language": "Language"
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "informationWeCollect": "Information We Collect",
+    "weMayCollect": "We may collect the following types of information:",
+    "sections": [
+      {
+        "title": "1.1 Personal Information",
+        "items": [
+          "Name, email address, phone number, and other contact details.",
+          "Login credentials, including those linked with social media or Google sign-ins."
+        ]
+      },
+      {
+        "title": "1.2 Location Data",
+        "items": [
+          "GPS location to enable features like repair location tracking and technician navigation."
+        ]
+      },
+      {
+        "title": "1.3 Transactional Data",
+        "items": [
+          "Payment details (e.g., credit/debit card information), invoices, and transaction history."
+        ]
+      },
+      {
+        "title": "1.4 Usage Data",
+        "items": [
+          "Information about your device, including IP address, browser type, operating system, and app usage data."
+        ]
+      },
+      {
+        "title": "1.5 Media Files",
+        "items": [
+          "Images or videos uploaded to the platform for repair service requests or during technician updates."
+        ]
+      }
+    ],
+    "howWeUse": "How We Use Your Information",
+    "weUseYourInfo": "We use your information to:",
+    "uses": [
+      "Facilitate account creation and logins.",
+      "Process and manage repair service requests and job details.",
+      "Enable real-time tracking and provide status updates.",
+      "Process payments and generate invoices.",
+      "Improve user experience through analytics and feedback.",
+      "Communicate important updates, such as notifications and support responses."
+    ],
+    "infoSharing": "Information Sharing and Disclosure",
+    "infoSharingDesc": "We do not sell or rent your information to third parties. However, we may share your data in the following scenarios:",
+    "details": [
+      "With Technicians: To provide job details and enable communication for repair services.",
+      "Service Providers: With third-party vendors who help us process payments or analyze app performance.",
+      "Legal Compliance: If required by law or to protect the safety and rights of our users."
+    ],
+    "data_retention": {
+      "title": "Data Retention",
+      "description": "We retain your information for as long as necessary to fulfill the purposes outlined in this policy unless a longer retention period is required by law."
+    },
+    "your_rights": {
+      "title": "Your Rights",
+      "description": "You have the right to:",
+      "details": [
+        "Access, update, or delete your personal information.",
+        "Opt-out of marketing communications.",
+        "Request a copy of your data or restrict its processing."
+      ],
+      "contact": "To exercise these rights, contact us at [Insert Contact Email]."
+    },
+    "security_of_your_information": {
+      "title": "Security of Your Information",
+      "description": "We use industry-standard measures to protect your data. However, no electronic storage method is 100% secure, and we cannot guarantee absolute security."
+    },
+    "cookies_and_tracking": {
+      "title": "Cookies and Tracking Technologies",
+      "description": "Our Services may use cookies or similar technologies to enhance user experience and track usage patterns. You can manage cookie preferences through your device settings."
+    },
+    "third_party_links": {
+      "title": "Third-Party Links",
+      "description": "Our app may contain links to third-party websites or services. We are not responsible for their privacy practices."
+    },
+    "updates_to_privacy_policy": {
+      "title": "Updates to This Privacy Policy",
+      "description": "We may update this policy from time to time. Changes will be communicated through the app or website. Please review this policy periodically for updates."
+    }
+  },
+  "managePaymentMethods": {
+    "technician": {
+      "title": "Manage Payments",
+      "addNew": "Connect Account",
+      "paymentMethod": "Stripe Connect",
+      "completeOnboarding": "Complete Onboarding",
+      "invoice": "Generate invoice",
+      "invoiceBUtton": "Generate Invoice"
+    },
+    "customer": {
+      "title": "Manage Payment Methods",
+      "addNew": "Add New",
+      "paymentMethod": "Stripe"
+    }
+  },
+  "map": {
+    "placeholder": "Enter a location or coordinates",
+    "fetchingLocation": "Fetching location...",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "address": "Address",
+    "location": "Location"
+  },
+  "paymentMethods": {
+    "title": "Payment Methods",
+    "addNew": "Add New",
+    "paymentMethod": "Stripe",
+    "deleteModal": {
+      "title": "Delete Payment Method",
+      "description": "Are you sure you want to delete this payment method?",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "emptyState": {
+      "title": "No Payment Methods Added",
+      "description": "Please add a payment method to continue",
+      "cta": "Add Payment Method"
+    },
+    "default": {
+      "default": "Default",
+      "makeDefault": "Set as default"
+    },
+    "loading": {
+      "message": "Loading payment methods...",
+      "initiating": "Initiating request...",
+      "wait": "Please wait..."
+    },
+    "error": {
+      "message": "Failed to load payment methods",
+      "description": "An error occurred while fetching payment methods. Please try again later."
+    }
+  },
+  "supportChat": {
+    "title": "Support Chat",
+    "search": "Search",
+    "noChats": "No chats found",
+    "noMessages": "No messages found",
+    "noResults": "No results found",
+    "createSupportChatDesc": "Create a support chat to get help from our team"
+  }
+}

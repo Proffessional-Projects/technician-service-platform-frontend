@@ -1,0 +1,15 @@
+export { default as ActivityIcon } from './ActivityIcon';
+export { default as ArchiveBookIcon } from './ArchiveBookIcon';
+export { default as ChartIcon } from './ChartIcon';
+export { default as ChatIcon } from './ChatIcon';
+export { default as ClockIcon } from './ClockIcon';
+export { default as DashboardIcon } from './DashboardIcon';
+export { default as HelpCenterIcon } from './HelpCenterIcon';
+export { default as JobIcon } from './JobIcon';
+export { default as LogoutIcon } from './LogoutIcon';
+export { default as NotificationIcon } from './NotificationIcon';
+export { default as PeopleIcon } from './PeopleIcon';
+export { default as ReceiptIcon } from './ReceiptIcon';
+export { default as RevenueIcon } from './RevenueIcon';
+export { default as SettingIcon } from './SettingIcon';
+export { default as UserIcon } from './UserIcon';
